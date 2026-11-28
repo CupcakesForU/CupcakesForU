@@ -11,7 +11,7 @@ I'm not really sure what to write so I will be answering nonexistent questions
 
 1 why are you a sprout fictkin?
 
-- I really cope with presenting myself as him bc then people don't see me as bad as a person if they know I'm just extremely overprotective 🥺
+- I really love presenting myself as him bc then people don't see me as a bad person if they know I'm just extremely overprotective 🥺 I relate to him ALOT
 <!--
 **CupcakesForU/CupcakesForU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
