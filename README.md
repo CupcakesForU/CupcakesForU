@@ -2,16 +2,13 @@ I really REALLY like sprout and you should too!!!!
 
 <img width="580" height="713" alt="1000133048" src="https://github.com/user-attachments/assets/999a67ae-32a8-4073-894b-aeddb9ff7eee" />
 
+![1000133061](https://github.com/user-attachments/assets/54ddd756-e787-43ff-9f47-0289276f98cc)
+
+<img width="512" height="512" alt="1000133060" src="https://github.com/user-attachments/assets/8433165d-e4f0-427f-8829-623f947bbc1f" />
 
 
 
- 1 why do you relate to sprout?
 
-• I am really over protective and if I present myself as sprout to other people they would know that instead of getting angry at me for shooing some1 away
-
-2 what sprout themed things do u have/own?
-
-• ohh I loove this question - I have sprout wallpaper on my phone, lock screen, keyboard, pfp in every app, I have 2 sprout pins, 2 keychains I have a corner that has a lot of sprouts there (I know I dont have alot but I'm just really busy and never have motivation)
 
 <!--
 **CupcakesForU/CupcakesForU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
