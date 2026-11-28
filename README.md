@@ -1,5 +1,6 @@
 I really REALLY like sprout and you guys should too!!!!
 
+<img width="580" height="713" alt="1000133048" src="https://github.com/user-attachments/assets/999a67ae-32a8-4073-894b-aeddb9ff7eee" />
 
 <!--
 **CupcakesForU/CupcakesForU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
