@@ -1,6 +1,5 @@
 I really REALLY like sprout and you guys should too!!!!
 
-https://pin.it/1phiVBBuJ
 
 <!--
 **CupcakesForU/CupcakesForU** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
